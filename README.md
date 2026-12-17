@@ -29,7 +29,6 @@ testing data.
 
 
 ## Program:
-
 import pandas as pd
 from sklearn.datasets import load_iris
 from sklearn.linear_model import SGDClassifier
@@ -204,11 +203,6 @@ ax.set_ylabel(feat2 + " (scaled)")
 ax.set_title("Decision boundary (SGD Logistic) — trained on 2 features")
 ax.legend()
 plt.show()
-
-
-
-
-```
 
 ## Output:
 <img width="847" height="845" alt="image" src="https://github.com/user-attachments/assets/eac801be-11ae-4a6b-96cb-ba08c52d6b8e" />
